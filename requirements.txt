@@ -1,0 +1,1 @@
+dissect.extfs>=3.15   # 물리 덤프(blk0_mmcblk0.bin) ext4 파싱용. FFS zip만 쓸 때는 불필요
