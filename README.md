@@ -165,9 +165,8 @@ python -m timeanchor.cli "<케이스 폴더 또는 이미지>" --html out.html
 | `timeanchor/model.py` | 레코드, 그룹 데이터 구조, 시각 표시 |
 | `packaging/`, `build_exe.bat` | 실행 파일 빌드 |
 
-## 저작자 및 라이선스
+##  라이선스
 
-- 저작자: jh <jangjh1423@gmail.com>
 - 라이선스: GNU Affero General Public License v3.0 (`LICENSE` 참고)
 - 사용 라이브러리
 
